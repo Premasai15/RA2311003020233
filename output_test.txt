@@ -1,0 +1,11 @@
+{'Authorization': 'Bearer QkbpxH'}  FAIL 401
+{'Authorization': 'QkbpxH'}  FAIL 401
+{'Access-Code': 'QkbpxH'}  FAIL 401
+{'access_code': 'QkbpxH'}  FAIL 401
+{'X-Access-Code': 'QkbpxH'}  FAIL 401
+{'X-Access-Token': 'QkbpxH'}  FAIL 401
+{'X-Api-Key': 'QkbpxH'}  FAIL 401
+{} ?access_code=QkbpxH FAIL 401
+{} ?accessCode=QkbpxH FAIL 401
+{} ?code=QkbpxH FAIL 401
+{} ?token=QkbpxH FAIL 401
